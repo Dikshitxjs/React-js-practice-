@@ -1,13 +1,12 @@
-import UserGreeting from "./UserGreeting";
-import List from "./assets/List";
+import Mycomponent from "./MYComponent";
+import Counter from "./assets/Counter";
+function App(){
 
-function App() {
-  return (
-    <>
-<UserGreeting isLoggedIn={false} username="DikshitPhuyal"/>
-<List/>
-</>
+  return(
+    <> 
+    <Mycomponent/>
+    <Counter/>
+    </>
   );
 }
-
 export default App;
